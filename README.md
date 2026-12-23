@@ -4,7 +4,7 @@
 
 **AI/ML & Full-Stack Developer** building practical products across NLP, security, and voice AI.
 
-[🌐 Portfolio](https://samcodes71.github.io/portfolio/) · [✉️ Email](mailto:samarthdubey.work@gmail.com)
+[🌐 Portfolio](https://samcodes71.github.io/portfolio/) · [Email](mailto:samarthdubey.work@gmail.com)
 
 [![GitHub followers](https://img.shields.io/github/followers/SamCodes71?style=for-the-badge&logo=github&label=Followers)](https://github.com/SamCodes71)
 [![GitHub stars](https://img.shields.io/github/stars/SamCodes71?style=for-the-badge&logo=github&label=Stars)](https://github.com/SamCodes71?tab=repositories)
